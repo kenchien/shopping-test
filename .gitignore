@@ -26,5 +26,12 @@ yarn-error.log*
 /playwright-report
 /test-results
 
+# Allure
+/allure-report
+/allure-results
+
+# Docs
+/docs
+
 # Claude Code local settings
 .claude/
